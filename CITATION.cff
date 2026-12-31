@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite Peakfold and include the revision you used."
+type: software
+title: "Peakfold"
+authors:
+  - family-names: Oak
+    given-names: Nick
+repository-code: "https://github.com/btw-research/peakfold"
+abstract: "A streaming peak meter for interleaved floating-point PCM, with a C99 and C++17 header, a command-line tool and Lean proofs of bounds for two fixed-point interpolation banks."
+license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0"

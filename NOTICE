@@ -1,0 +1,55 @@
+Peakfold
+Copyright 2026 Nick Oak
+
+Nick Oak created Peakfold with help from OpenAI Codex in engineering,
+experiments, formalization and writing.
+
+Software
+
+Original software in include/, src/, tests/, examples/, experiments/ and
+formal/, including the Lean proofs and certificates, build files and
+code snippets in the documentation, is source-available under the PolyForm Noncommercial
+License 1.0.0. See LICENSE for the full terms.
+
+Permitted purposes include any noncommercial purpose and use by any
+charitable organization, educational institution, public research
+organization, public safety or health organization, environmental
+protection organization, or government institution, regardless of the
+source of funding or obligations resulting from the funding.
+
+When distributing the software, pass on the terms or their URL and any
+Required Notice lines supplied by the licensor. The patent license covers
+claims the licensor can license or becomes able to license that you would
+infringe by using the software. The Patent Defense clause applies.
+
+For separate commercial software terms, open a non-confidential request
+to connect at https://github.com/btw-research/peakfold/issues.
+The issue is public. Keep private information out of it.
+
+Writing
+
+The original calculated tables and written explanations are available
+under Creative Commons Attribution 4.0 International (CC BY 4.0). You may
+share and adapt it, including commercially. Credit Nick Oak, retain the
+supplied attribution and license information, link to the source and
+license, and indicate any changes. Code snippets remain under the
+software terms above.
+
+Source  https://github.com/btw-research/peakfold
+Terms   https://creativecommons.org/licenses/by/4.0/
+
+Filter and provenance
+
+The interpolation convention in include/peakfold.h and the corresponding
+fixed-point tables in include/ and formal/ derive from the 49-tap
+filter in libebur128 by Jan Kokemüller and contributors. Retain the
+original copyright and permission notice in NOTICE.libebur128 with the
+header and derivatives. Its permissions remain in force.
+
+Source  https://github.com/jiixyj/libebur128/blob/1f3fc73c9526c462405613e4fedca5d0f9fad9fc/ebur128/ebur128.c
+
+These grants cover only rights held by the licensor. Existing rights
+and prior grants remain intact. Cited work and third-party materials
+retain their own terms. The toolchains, Python, Lean, mathlib and the
+optional libsndfile dependency are separate and retain their own
+licenses. No libraries, integration patches or recordings are bundled.

@@ -1,0 +1,23 @@
+name = "peakfold"
+version = "0.1.0"
+defaultTargets = ["Peakfold", "Bank12", "Bank24", "Transfer", "Margins"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "Peakfold"
+
+[[lean_lib]]
+name = "Bank12"
+
+[[lean_lib]]
+name = "Bank24"
+
+[[lean_lib]]
+name = "Transfer"
+
+[[lean_lib]]
+name = "Margins"

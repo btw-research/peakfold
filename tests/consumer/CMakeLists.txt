@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+project(peakfold_consumer LANGUAGES CXX)
+enable_testing()
+find_package(peakfold CONFIG REQUIRED)
+add_executable(peakfold_consumer ../consume.cpp)
+target_compile_features(peakfold_consumer PRIVATE cxx_std_17)
+target_link_libraries(peakfold_consumer PRIVATE peakfold::peakfold)
+add_test(NAME consume COMMAND peakfold_consumer)
